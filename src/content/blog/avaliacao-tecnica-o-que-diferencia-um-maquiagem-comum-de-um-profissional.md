@@ -2,7 +2,7 @@
 title: "Avaliação Técnica: O Que Diferencia um Maquiagem Comum de um Profissional"
 description: "Avaliação Técnica: O Que Diferencia um Maquiagem Comum de um Profissional"
 pubDate: "2026-12-22"
-heroImage: "/images/avaliacao-tecnica-o-que-diferencia-um-maquiagem-comum-de-um-profissional.jpg"
+heroImage: "https://images.pexels.com/photos/29692109/pexels-photo-29692109.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "maquiagem profissional"
   - "makeup"

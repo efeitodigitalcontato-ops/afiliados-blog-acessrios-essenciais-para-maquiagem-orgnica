@@ -2,7 +2,7 @@
 title: "Iniciante em Maquiagem? Comece por Este Roteiro Simples"
 description: "Iniciante em Maquiagem? Comece por Este Roteiro Simples"
 pubDate: "2026-12-22"
-heroImage: "/images/iniciante-em-maquiagem-comece-por-este-roteiro-simples.jpg"
+heroImage: "https://images.pexels.com/photos/29692126/pexels-photo-29692126.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "colchão"
 ---

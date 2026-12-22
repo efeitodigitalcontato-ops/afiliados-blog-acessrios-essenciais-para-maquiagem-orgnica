@@ -2,7 +2,7 @@
 title: "Barato vs Premium em Maquiagem: Onde Realmente Compensa Investir?"
 description: "Barato vs Premium em Maquiagem: Onde Realmente Compensa Investir?"
 pubDate: "2026-12-22"
-heroImage: "/images/barato-vs-premium-em-maquiagem-onde-realmente-compensa-investir.jpg"
+heroImage: "https://images.pexels.com/photos/12955707/pexels-photo-12955707.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "maquiagem"
   - "beleza"

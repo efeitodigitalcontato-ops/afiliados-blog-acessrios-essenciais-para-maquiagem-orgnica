@@ -2,7 +2,7 @@
 title: "Veredito Final: Qual maquiagem Vale Mais a Pena Comprar Hoje?"
 description: "Veredito Final: Qual maquiagem Vale Mais a Pena Comprar Hoje?"
 pubDate: "2026-12-22"
-heroImage: "/images/veredito-final-qual-maquiagem-vale-mais-a-pena-comprar-hoje.jpg"
+heroImage: "https://images.pexels.com/photos/6077189/pexels-photo-6077189.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "maquiagem"
   - "beleza"

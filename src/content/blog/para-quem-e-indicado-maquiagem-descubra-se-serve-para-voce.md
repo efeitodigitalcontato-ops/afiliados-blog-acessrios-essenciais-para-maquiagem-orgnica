@@ -2,7 +2,7 @@
 title: "Para Quem É Indicado Maquiagem? Descubra se Serve para Você"
 description: "Para Quem É Indicado Maquiagem? Descubra se Serve para Você"
 pubDate: "2026-12-22"
-heroImage: "/images/para-quem-e-indicado-maquiagem-descubra-se-serve-para-voce.jpg"
+heroImage: "https://images.pexels.com/photos/32426531/pexels-photo-32426531.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "maquiagem"
   - "tutorial de makeup"

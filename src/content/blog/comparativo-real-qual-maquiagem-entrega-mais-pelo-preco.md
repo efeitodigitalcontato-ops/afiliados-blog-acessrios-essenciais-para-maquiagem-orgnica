@@ -2,7 +2,7 @@
 title: "Comparativo Real: Qual maquiagem Entrega Mais pelo Preço?"
 description: "Comparativo Real: Qual maquiagem Entrega Mais pelo Preço?"
 pubDate: "2026-12-22"
-heroImage: "/images/comparativo-real-qual-maquiagem-entrega-mais-pelo-preco.jpg"
+heroImage: "https://images.pexels.com/photos/29611783/pexels-photo-29611783.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "maquiagem"
   - "base"

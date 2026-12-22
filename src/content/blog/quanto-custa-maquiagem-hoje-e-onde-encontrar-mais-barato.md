@@ -2,7 +2,7 @@
 title: "Quanto Custa Maquiagem Hoje e Onde Encontrar Mais Barato?"
 description: "Quanto Custa Maquiagem Hoje e Onde Encontrar Mais Barato?"
 pubDate: "2026-12-22"
-heroImage: "/images/quanto-custa-maquiagem-hoje-e-onde-encontrar-mais-barato.jpg"
+heroImage: "https://images.pexels.com/photos/13734542/pexels-photo-13734542.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "makeup"
   - "maquiagem"

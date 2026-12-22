@@ -2,7 +2,7 @@
 title: "O Segredo para Acertar na Escolha de Maquiagem Sem Depender de Vendedor"
 description: "O Segredo para Acertar na Escolha de Maquiagem Sem Depender de Vendedor"
 pubDate: "2026-12-22"
-heroImage: "/images/o-segredo-para-acertar-na-escolha-de-maquiagem-sem-depender-de-vendedor.jpg"
+heroImage: "https://images.pexels.com/photos/13734542/pexels-photo-13734542.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "colchão"
 ---

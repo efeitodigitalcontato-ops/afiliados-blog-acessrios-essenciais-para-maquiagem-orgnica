@@ -2,7 +2,7 @@
 title: "Qual Marca de Maquiagem Tem Melhor Assistência e Garantia?"
 description: "Qual Marca de Maquiagem Tem Melhor Assistência e Garantia?"
 pubDate: "2026-12-22"
-heroImage: "/images/qual-marca-de-maquiagem-tem-melhor-assistencia-e-garantia.jpg"
+heroImage: "https://images.pexels.com/photos/7563654/pexels-photo-7563654.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "maquiagem"
   - "marca"

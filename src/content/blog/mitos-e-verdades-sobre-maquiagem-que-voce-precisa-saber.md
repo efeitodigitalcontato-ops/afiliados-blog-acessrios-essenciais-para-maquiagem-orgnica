@@ -2,7 +2,7 @@
 title: "Mitos e Verdades Sobre Maquiagem que Você Precisa Saber"
 description: "Mitos e Verdades Sobre Maquiagem que Você Precisa Saber"
 pubDate: "2026-12-22"
-heroImage: "/images/mitos-e-verdades-sobre-maquiagem-que-voce-precisa-saber.jpg"
+heroImage: "https://images.pexels.com/photos/36138118/pexels-photo-36138118.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "maquiagem"
   - "dicas"

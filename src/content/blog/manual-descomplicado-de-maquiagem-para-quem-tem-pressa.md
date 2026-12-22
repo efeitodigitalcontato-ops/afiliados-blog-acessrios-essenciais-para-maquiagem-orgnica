@@ -2,7 +2,7 @@
 title: "Manual Descomplicado de Maquiagem para Quem Tem Pressa"
 description: "Manual Descomplicado de Maquiagem para Quem Tem Pressa"
 pubDate: "2026-12-22"
-heroImage: "/images/manual-descomplicado-de-maquiagem-para-quem-tem-pressa.jpg"
+heroImage: "https://images.pexels.com/photos/31251108/pexels-photo-31251108.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "maquiagem"
   - "tutorial"

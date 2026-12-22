@@ -2,7 +2,7 @@
 title: "Vale Esperar Promoção para Comprar Maquiagem em 2026?"
 description: "Vale Esperar Promoção para Comprar Maquiagem em 2026?"
 pubDate: "2026-12-22"
-heroImage: "/images/vale-esperar-promocao-para-comprar-maquiagem-em-2026.jpg"
+heroImage: "https://images.pexels.com/photos/5632327/pexels-photo-5632327.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "promoção"
   - "maquiagem"

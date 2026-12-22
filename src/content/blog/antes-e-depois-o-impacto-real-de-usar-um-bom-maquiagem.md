@@ -2,7 +2,7 @@
 title: "Antes e Depois: O Impacto Real de Usar um Bom maquiagem"
 description: "Antes e Depois: O Impacto Real de Usar um Bom maquiagem"
 pubDate: "2026-12-22"
-heroImage: "/images/antes-e-depois-o-impacto-real-de-usar-um-bom-maquiagem.jpg"
+heroImage: "https://images.pexels.com/photos/35713614/pexels-photo-35713614.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "maquiage"
   - "makeup"

@@ -2,7 +2,7 @@
 title: "É Bom Mesmo ou Puro Marketing? Raio-X de Maquiagem"
 description: "É Bom Mesmo ou Puro Marketing? Raio-X de Maquiagem"
 pubDate: "2026-12-22"
-heroImage: "/images/e-bom-mesmo-ou-puro-marketing-raio-x-de-maquiagem.jpg"
+heroImage: "https://images.pexels.com/photos/7290113/pexels-photo-7290113.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "colchão"
 ---

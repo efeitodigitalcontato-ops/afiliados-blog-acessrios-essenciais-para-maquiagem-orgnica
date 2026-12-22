@@ -2,7 +2,7 @@
 title: "Os 5 Melhores Modelos de Maquiagem com Ótimo Custo-Benefício"
 description: "Os 5 Melhores Modelos de Maquiagem com Ótimo Custo-Benefício"
 pubDate: "2026-12-22"
-heroImage: "/images/os-5-melhores-modelos-de-maquiagem-com-otimo-custo-beneficio.jpg"
+heroImage: "https://images.pexels.com/photos/36138114/pexels-photo-36138114.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "maquiagem"
   - "base"

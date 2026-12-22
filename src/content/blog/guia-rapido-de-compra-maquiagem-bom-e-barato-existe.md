@@ -2,7 +2,7 @@
 title: "Guia Rápido de Compra: Maquiagem Bom e Barato Existe?"
 description: "Guia Rápido de Compra: Maquiagem Bom e Barato Existe?"
 pubDate: "2026-12-22"
-heroImage: "/images/guia-rapido-de-compra-maquiagem-bom-e-barato-existe.jpg"
+heroImage: "https://images.pexels.com/photos/37097423/pexels-photo-37097423.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "colchão"
 ---

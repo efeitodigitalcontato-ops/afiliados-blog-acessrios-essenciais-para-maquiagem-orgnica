@@ -2,7 +2,7 @@
 title: "Testei Maquiagem por 30 Dias: O Que Realmente Importa"
 description: "Testei Maquiagem por 30 Dias: O Que Realmente Importa"
 pubDate: "2026-12-22"
-heroImage: "/images/testei-maquiagem-por-30-dias-o-que-realmente-importa.jpg"
+heroImage: "https://images.pexels.com/photos/8990590/pexels-photo-8990590.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "maquiagem"
   - "beleza"

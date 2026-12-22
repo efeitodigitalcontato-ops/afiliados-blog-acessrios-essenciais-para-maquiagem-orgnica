@@ -2,7 +2,7 @@
 title: "Dicas Práticas para Aproveitar Maquiagem por Muito Mais Tempo"
 description: "Dicas Práticas para Aproveitar Maquiagem por Muito Mais Tempo"
 pubDate: "2026-12-22"
-heroImage: "/images/dicas-praticas-para-aproveitar-maquiagem-por-muito-mais-tempo.jpg"
+heroImage: "https://images.pexels.com/photos/7290656/pexels-photo-7290656.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "makeup"
   - "maquiagem"

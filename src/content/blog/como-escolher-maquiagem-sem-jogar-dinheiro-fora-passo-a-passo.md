@@ -2,7 +2,7 @@
 title: "Como Escolher maquiagem Sem Jogar Dinheiro Fora (Passo a Passo)"
 description: "Como Escolher maquiagem Sem Jogar Dinheiro Fora (Passo a Passo)"
 pubDate: "2026-12-22"
-heroImage: "/images/como-escolher-maquiagem-sem-jogar-dinheiro-fora-passo-a-passo.jpg"
+heroImage: "https://images.pexels.com/photos/29902516/pexels-photo-29902516.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "maquiagem"
   - "beleza"
