@@ -2,7 +2,7 @@
 title: "Como Comparar Especificações de Produtos para maquiagem simples Sem Confusão"
 description: "Descubra como comparar especificações de produtos para maquiagem simples com facilidade e sem confusão. Este guia detalhado ajuda você a tomar decisões informadas sobre suas compras."
 pubDate: "2026-12-22"
-heroImage: "/images/como-comparar-especificacoes-de-produtos-para-maquiagem-simples-sem-confusao.jpg"
+heroImage: "https://images.pexels.com/photos/39400892/pexels-photo-39400892.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "maquiagem"
   - "beleza"

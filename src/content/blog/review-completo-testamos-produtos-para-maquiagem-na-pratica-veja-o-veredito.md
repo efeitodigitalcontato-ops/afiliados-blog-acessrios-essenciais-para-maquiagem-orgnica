@@ -2,7 +2,7 @@
 title: "Review Completo: Testamos Produtos para maquiagem na Prática — Veja o Veredito"
 description: "Review Completo: Testamos Produtos para maquiagem na Prática — Veja o Veredito"
 pubDate: "2026-12-22"
-heroImage: "/images/review-completo-testamos-produtos-para-maquiagem-na-pratica-veja-o-veredito.jpg"
+heroImage: "https://images.pexels.com/photos/6953998/pexels-photo-6953998.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "base líquida mac studio fix flawless spf 15"
   - "iluminador mineral veil urban decay"

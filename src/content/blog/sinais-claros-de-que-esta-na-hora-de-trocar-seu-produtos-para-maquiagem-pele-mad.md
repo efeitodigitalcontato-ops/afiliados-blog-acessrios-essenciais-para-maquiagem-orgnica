@@ -2,7 +2,7 @@
 title: "Sinais Claros de que Está na Hora de Trocar Seu Produtos para maquiagem pele madura"
 description: "Sinais Claros de que Está na Hora de Trocar Seu Produtos para maquiagem pele madura"
 pubDate: "2026-12-22"
-heroImage: "/images/sinais-claros-de-que-esta-na-hora-de-trocar-seu-produtos-para-maquiagem-pele-mad.jpg"
+heroImage: "https://images.pexels.com/photos/16650943/pexels-photo-16650943.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "maquiagem para pele madura"
   - "produtos para rosto adulto"

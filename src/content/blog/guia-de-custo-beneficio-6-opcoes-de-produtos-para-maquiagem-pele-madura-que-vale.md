@@ -2,7 +2,7 @@
 title: "Guia de Custo-Benefício: 6 Opções de Produtos para maquiagem pele madura Que Valem Cada Centavo"
 description: "Guia de Custo-Benefício: 6 Opções de Produtos para maquiagem pele madura Que Valem Cada Centavo"
 pubDate: "2026-12-22"
-heroImage: "/images/guia-de-custo-beneficio-6-opcoes-de-produtos-para-maquiagem-pele-madura-que-vale.jpg"
+heroImage: "https://images.pexels.com/photos/8266768/pexels-photo-8266768.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "maquiagem"
   - "pele madura"

@@ -2,7 +2,7 @@
 title: "Vale Esperar Promoção para Comprar Produtos para maquiagem artistica em 2026?"
 description: "Vale Esperar Promoção para Comprar Produtos para maquiagem artistica em 2026?"
 pubDate: "2026-12-22"
-heroImage: "/images/vale-esperar-promocao-para-comprar-produtos-para-maquiagem-artistica-em-2026.jpg"
+heroImage: "https://images.pexels.com/photos/7564161/pexels-photo-7564161.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "maquiagem artística"
   - "compras online"

@@ -2,7 +2,7 @@
 title: "Veredito Final: Qual produtos para maquiagem basica pele madura Vale Mais a Pena Comprar Hoje?"
 description: "Descubra os melhores produtos para maquiagem básica para pele madura. Analisamos o mercado e trazemos as opções mais eficazes e adequadas ao seu tipo de pele."
 pubDate: "2026-12-22"
-heroImage: "/images/veredito-final-qual-produtos-para-maquiagem-basica-pele-madura-vale-mais-a-pena-.jpg"
+heroImage: "https://images.pexels.com/photos/6874132/pexels-photo-6874132.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "maquiagem para pele madura"
   - "base para pele madura"

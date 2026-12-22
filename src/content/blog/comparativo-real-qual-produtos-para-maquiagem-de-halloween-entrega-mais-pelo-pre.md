@@ -2,7 +2,7 @@
 title: "Comparativo Real: Qual produtos para maquiagem de halloween Entrega Mais pelo Preço?"
 description: "Descubra quais produtos para maquiagem de Halloween oferecem o melhor custo-benefício e esculpam sua fantasia perfeita. Nossos critérios práticos ajudarão você a tomar uma decisão informada."
 pubDate: "2026-12-22"
-heroImage: "/images/comparativo-real-qual-produtos-para-maquiagem-de-halloween-entrega-mais-pelo-pre.jpg"
+heroImage: "https://images.pexels.com/photos/14147220/pexels-photo-14147220.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "comparativo"
   - "real"

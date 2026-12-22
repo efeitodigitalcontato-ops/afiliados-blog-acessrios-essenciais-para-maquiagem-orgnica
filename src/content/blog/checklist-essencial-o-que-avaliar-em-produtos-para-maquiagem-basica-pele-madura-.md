@@ -2,7 +2,7 @@
 title: "Checklist Essencial: O Que Avaliar em Produtos para maquiagem basica pele madura Antes de Fechar Pedido"
 description: "Descubra os critérios essenciais para escolher produtos de maquiagem adequados à pele madura. Aprenda a evitar erros comuns e obtenha as melhores opções do mercado."
 pubDate: "2026-12-22"
-heroImage: "/images/checklist-essencial-o-que-avaliar-em-produtos-para-maquiagem-basica-pele-madura-.jpg"
+heroImage: "https://images.pexels.com/photos/6816337/pexels-photo-6816337.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "checklist"
   - "essencial"

@@ -2,7 +2,7 @@
 title: "Como Economizar na Compra de Produtos para maquiagem passo a passo Sem Abrir Mão da Qualidade"
 description: "Descubra como economizar na compra de produtos para maquiagem sem perder em qualidade. Aprenda dicas práticas e estratégias eficazes."
 pubDate: "2026-12-22"
-heroImage: "/images/como-economizar-na-compra-de-produtos-para-maquiagem-passo-a-passo-sem-abrir-mao.jpg"
+heroImage: "https://images.pexels.com/photos/4889711/pexels-photo-4889711.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "maquiagem economia qualidade produtos beleza dicas compra"
 ---

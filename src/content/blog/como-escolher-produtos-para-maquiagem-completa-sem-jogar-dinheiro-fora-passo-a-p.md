@@ -2,7 +2,7 @@
 title: "Como Escolher produtos para maquiagem completa Sem Jogar Dinheiro Fora (Passo a Passo)"
 description: "Como Escolher produtos para maquiagem completa Sem Jogar Dinheiro Fora (Passo a Passo)"
 pubDate: "2026-12-22"
-heroImage: "/images/como-escolher-produtos-para-maquiagem-completa-sem-jogar-dinheiro-fora-passo-a-p.jpg"
+heroImage: "https://images.pexels.com/photos/324656/pexels-photo-324656.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "maquiagem completa"
   - "escolha de produtos"

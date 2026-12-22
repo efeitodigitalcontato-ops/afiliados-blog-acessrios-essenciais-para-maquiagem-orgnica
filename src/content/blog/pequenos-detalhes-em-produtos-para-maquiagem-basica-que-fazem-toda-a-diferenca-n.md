@@ -2,7 +2,7 @@
 title: "Pequenos Detalhes em Produtos para maquiagem basica Que Fazem Toda a Diferença no Uso"
 description: "Descubra os pequenos detalhes que transformam sua experiência com produtos básicos de maquiagem. Conheça dicas práticas e decisivas para escolher o melhor."
 pubDate: "2026-12-22"
-heroImage: "/images/pequenos-detalhes-em-produtos-para-maquiagem-basica-que-fazem-toda-a-diferenca-n.jpg"
+heroImage: "https://images.pexels.com/photos/8990704/pexels-photo-8990704.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Maquiagem básica"
   - "Produtos de beleza"

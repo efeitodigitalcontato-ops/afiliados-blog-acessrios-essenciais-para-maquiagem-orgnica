@@ -2,7 +2,7 @@
 title: "Tendências de Produtos para maquiagem em 2026: O Que Mudou nos Novos Modelos"
 description: "Tendências de Produtos para maquiagem em 2026: O Que Mudou nos Novos Modelos"
 pubDate: "2026-12-22"
-heroImage: "/images/tendencias-de-produtos-para-maquiagem-em-2026-o-que-mudou-nos-novos-modelos.jpg"
+heroImage: "https://images.pexels.com/photos/8128684/pexels-photo-8128684.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "tendências beauty 2026"
   - "produtos para maquiagem"

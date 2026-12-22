@@ -2,7 +2,7 @@
 title: "Por Que Tanta Gente Troca de Produtos para maquiagem passo a passo Depois de Poucos Meses?"
 description: "Entenda por que as pessoas trocam constantemente seus produtos de maquiagem e descubra como escolher os melhores itens para você. Conheça dicas práticas e tire suas dúvidas neste artigo completo."
 pubDate: "2026-12-22"
-heroImage: "/images/por-que-tanta-gente-troca-de-produtos-para-maquiagem-passo-a-passo-depois-de-pou.jpg"
+heroImage: "https://images.pexels.com/photos/7576006/pexels-photo-7576006.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "tanta"
   - "gente"

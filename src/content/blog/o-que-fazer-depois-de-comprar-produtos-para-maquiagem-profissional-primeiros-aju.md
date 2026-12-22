@@ -2,7 +2,7 @@
 title: "O Que Fazer Depois de Comprar Produtos para maquiagem profissional: Primeiros Ajustes"
 description: "O Que Fazer Depois de Comprar Produtos para maquiagem profissional: Primeiros Ajustes"
 pubDate: "2026-12-22"
-heroImage: "/images/o-que-fazer-depois-de-comprar-produtos-para-maquiagem-profissional-primeiros-aju.jpg"
+heroImage: "https://images.pexels.com/photos/32498633/pexels-photo-32498633.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "maquiagem profissional"
   - "equipamentos para maquiadores"

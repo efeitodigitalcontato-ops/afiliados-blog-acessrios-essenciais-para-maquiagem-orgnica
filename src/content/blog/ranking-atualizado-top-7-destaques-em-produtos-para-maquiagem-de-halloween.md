@@ -2,7 +2,7 @@
 title: "Ranking Atualizado: Top 7 Destaques em Produtos para maquiagem de halloween"
 description: "Descubra os melhores produtos para maquiagem de Halloween do mercado. Este ranking atualizado traz as últimas tendências e dicas práticas para ajudar você a escolher o melhor item."
 pubDate: "2026-12-22"
-heroImage: "/images/ranking-atualizado-top-7-destaques-em-produtos-para-maquiagem-de-halloween.jpg"
+heroImage: "https://images.pexels.com/photos/34538142/pexels-photo-34538142.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "maquiagem-halloween"
   - "produtos-maquiagem-festas"

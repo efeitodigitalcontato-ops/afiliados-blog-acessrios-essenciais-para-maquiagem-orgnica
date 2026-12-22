@@ -2,7 +2,7 @@
 title: "Quanto Custa Produtos para maquiagem simples Hoje e Onde Encontrar Mais Barato?"
 description: "Descubra os produtos para maquiagem mais acessíveis no mercado e aprenda como encontrar as melhores ofertas sem abrir mão da qualidade."
 pubDate: "2026-12-22"
-heroImage: "/images/quanto-custa-produtos-para-maquiagem-simples-hoje-e-onde-encontrar-mais-barato.jpg"
+heroImage: "https://images.pexels.com/photos/7290611/pexels-photo-7290611.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cosméticos baratos"
   - "produtos acessíveis maquiagem"

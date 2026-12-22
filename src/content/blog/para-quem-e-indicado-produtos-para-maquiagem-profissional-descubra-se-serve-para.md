@@ -2,7 +2,7 @@
 title: "Para Quem É Indicado Produtos para maquiagem profissional? Descubra se Serve para Você"
 description: "Descubra se os produtos para maquiagem profissional são adequados ao seu nível de experiência e necessidades. Saiba como escolher o melhor produto sem cometer erros."
 pubDate: "2026-12-22"
-heroImage: "/images/para-quem-e-indicado-produtos-para-maquiagem-profissional-descubra-se-serve-para.jpg"
+heroImage: "https://images.pexels.com/photos/4889711/pexels-photo-4889711.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "maquiagem profissional"
   - "produtos de beleza"

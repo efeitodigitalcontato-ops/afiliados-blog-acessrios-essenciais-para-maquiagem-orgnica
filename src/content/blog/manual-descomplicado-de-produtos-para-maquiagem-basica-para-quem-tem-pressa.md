@@ -2,7 +2,7 @@
 title: "Manual Descomplicado de Produtos para maquiagem basica para Quem Tem Pressa"
 description: "Manual Descomplicado de Produtos para maquiagem basica para Quem Tem Pressa"
 pubDate: "2026-12-22"
-heroImage: "/images/manual-descomplicado-de-produtos-para-maquiagem-basica-para-quem-tem-pressa.jpg"
+heroImage: "https://images.pexels.com/photos/32426531/pexels-photo-32426531.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "maquiagem básica"
   - "produtos de beleza essenciais"
