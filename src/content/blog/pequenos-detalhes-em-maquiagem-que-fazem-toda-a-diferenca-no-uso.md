@@ -2,7 +2,7 @@
 title: "Pequenos Detalhes em Maquiagem Que Fazem Toda a Diferença no Uso"
 description: "Pequenos Detalhes em Maquiagem Que Fazem Toda a Diferença no Uso"
 pubDate: "2026-12-22"
-heroImage: "/images/pequenos-detalhes-em-maquiagem-que-fazem-toda-a-diferenca-no-uso.jpg"
+heroImage: "https://images.pexels.com/photos/7588587/pexels-photo-7588587.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "maquiagem"
   - "dicas de maquiagem"
