@@ -1,0 +1,25 @@
+backend:
+  name: github
+  repo: efeitodigitalcontato-ops/afiliados-blog-acessrios-essenciais-para-maquiagem-orgnica
+  branch: main
+
+media_folder: "public/images/posts"
+public_folder: "/images/posts"
+
+collections:
+  - name: "blog"
+    label: "Artigos"
+    label_singular: "Artigo"
+    folder: "src/content/blog"
+    create: true
+    slug: "{{slug}}"
+    format: "frontmatter"
+    fields:
+      - { label: "Título", name: "title", widget: "string" }
+      - { label: "Descrição (SEO)", name: "description", widget: "text" }
+      - { label: "Data de Publicação", name: "pubDate", widget: "datetime", type: "date", format: "YYYY-MM-DD", default: "" }
+      - { label: "Imagem de Destaque", name: "heroImage", widget: "image", required: false }
+      - { label: "Link de Afiliado Customizado", name: "affiliateLink", widget: "string", required: false }
+      - { label: "Categoria", name: "category", widget: "select", options: ["Reviews", "Comparativos", "Guias", "Dicas"], default: "Reviews", required: false }
+      - { label: "Autor", name: "author", widget: "string", default: "Equipe Editorial" }
+      - { label: "Corpo do Artigo", name: "body", widget: "markdown" }
