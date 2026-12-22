@@ -1,0 +1,151 @@
+{
+  "categories": [
+    {
+      "name": "Guia de Compras e Custo-Benefício em Maquiagem Orgânica",
+      "slug": "guia-de-compras-e-custo-beneficio-em-maquiagem-organica",
+      "description": "Tudo o que você precisa saber para investir bem seu dinheiro em maquiagem orgânica, comparando preços, marcas e custo-benefício.",
+      "subcategories": [
+        {
+          "name": "Análise de Preços e Onde Comprar",
+          "slug": "analise-de-precos-e-onde-comprar",
+          "description": "Descubra quanto custa, onde encontrar mais barato e se vale a pena esperar promoções.",
+          "articles": [
+            {
+              "title": "Quanto Custa Maquiagem Hoje e Onde Encontrar Mais Barato?",
+              "slug": "quanto-custa-maquiagem-hoje-e-onde-encontrar-mais-barato"
+            },
+            {
+              "title": "Vale Esperar Promoção para Comprar Maquiagem em 2026?",
+              "slug": "vale-esperar-promocao-para-comprar-maquiagem-em-2026"
+            },
+            {
+              "title": "Qual Marca de Maquiagem Tem Melhor Assistência e Garantia?",
+              "slug": "qual-marca-de-maquiagem-tem-melhor-assistencia-e-garantia"
+            }
+          ]
+        },
+        {
+          "name": "Barato vs Premium",
+          "slug": "barato-vs-premium",
+          "description": "Comparativos detalhados entre produtos acessíveis e de alto padrão para saber onde compensa investir.",
+          "articles": [
+            {
+              "title": "Barato vs Premium em Maquiagem: Onde Realmente Compensa Investir?",
+              "slug": "barato-vs-premium-em-maquiagem-onde-realmente-compensa-investir"
+            },
+            {
+              "title": "Comparativo Real: Qual maquiagem Entrega Mais pelo Preço?",
+              "slug": "comparativo-real-qual-maquiagem-entrega-mais-pelo-preco"
+            },
+            {
+              "title": "Guia Rápido de Compra: Maquiagem Bom e Barato Existe?",
+              "slug": "guia-rapido-de-compra-maquiagem-bom-e-barato-existe"
+            },
+            {
+              "title": "Os 5 Melhores Modelos de Maquiagem com Ótimo Custo-Benefício",
+              "slug": "os-5-melhores-modelos-de-maquiagem-com-otimo-custo-beneficio"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Como Escolher e Usar Maquiagem Orgânica",
+      "slug": "como-escolher-e-usar-maquiagem-organica",
+      "description": "Passo a passo, roteiros para iniciantes e dicas práticas para acertar na escolha e no uso diário dos cosméticos naturais.",
+      "subcategories": [
+        {
+          "name": "Passo a Passo para Iniciantes",
+          "slug": "passo-a-passo-para-iniciantes",
+          "description": "Roteiros simples e orientações para quem está começando no universo da maquiagem orgânica.",
+          "articles": [
+            {
+              "title": "Como Escolher maquiagem Sem Jogar Dinheiro Fora (Passo a Passo)",
+              "slug": "como-escolher-maquiagem-sem-jogar-dinheiro-fora-passo-a-passo"
+            },
+            {
+              "title": "Iniciante em Maquiagem? Comece por Este Roteiro Simples",
+              "slug": "iniciante-em-maquiagem-comece-por-este-roteiro-simples"
+            },
+            {
+              "title": "Para Quem É Indicado Maquiagem? Descubra se Serve para Você",
+              "slug": "para-quem-e-indicado-maquiagem-descubra-se-serve-para-voce"
+            },
+            {
+              "title": "O Segredo para Acertar na Escolha de Maquiagem Sem Depender de Vendedor",
+              "slug": "o-segredo-para-acertar-na-escolha-de-maquiagem-sem-depender-de-vendedor"
+            }
+          ]
+        },
+        {
+          "name": "Dicas Práticas e Acessórios",
+          "slug": "dicas-praticas-e-acessorios",
+          "description": "Aprenda a aproveitar melhor seus produtos, conservar por mais tempo e utilizar os acessórios corretos.",
+          "articles": [
+            {
+              "title": "Guia Completo sobre Acessrios Essenciais para Maquiagem Orgnica: Como Escolher o Melhor para Você",
+              "slug": "guia-completo"
+            },
+            {
+              "title": "Dicas Práticas para Aproveitar Maquiagem por Muito Mais Tempo",
+              "slug": "dicas-praticas-para-aproveitar-maquiagem-por-muito-mais-tempo"
+            },
+            {
+              "title": "Manual Descomplicado de Maquiagem para Quem Tem Pressa",
+              "slug": "manual-descomplicado-de-maquiagem-para-quem-tem-pressa"
+            },
+            {
+              "title": "Pequenos Detalhes em Maquiagem Que Fazem Toda a Diferença no Uso",
+              "slug": "pequenos-detalhes-em-maquiagem-que-fazem-toda-a-diferenca-no-uso"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Avaliações, Testes e Análise Crítica",
+      "slug": "avaliacoes-testes-e-analise-critica",
+      "description": "Análises técnicas, testes reais de 30 dias e desmistificação sobre a qualidade e eficácia da maquiagem orgânica.",
+      "subcategories": [
+        {
+          "name": "Testes e Impacto Real",
+          "slug": "testes-e-impacto-real",
+          "description": "Veja o resultado de testes práticos e o impacto real do uso desses produtos na rotina.",
+          "articles": [
+            {
+              "title": "Antes e Depois: O Impacto Real de Usar um Bom maquiagem",
+              "slug": "antes-e-depois-o-impacto-real-de-usar-um-bom-maquiagem"
+            },
+            {
+              "title": "Testei Maquiagem por 30 Dias: O Que Realmente Importa",
+              "slug": "testei-maquiagem-por-30-dias-o-que-realmente-importa"
+            },
+            {
+              "title": "Veredito Final: Qual maquiagem Vale Mais a Pena Comprar Hoje?",
+              "slug": "veredito-final-qual-maquiagem-vale-mais-a-pena-comprar-hoje"
+            }
+          ]
+        },
+        {
+          "name": "Avaliação Técnica e Mitos",
+          "slug": "avaliacao-tecnica-e-mitos",
+          "description": "Análises técnicas sobre o que diferencia produtos comuns e desvendando mitos do marketing.",
+          "articles": [
+            {
+              "title": "Avaliação Técnica: O Que Diferencia um Maquiagem Comum de um Profissional",
+              "slug": "avaliacao-tecnica-o-que-diferencia-um-maquiagem-comum-de-um-profissional"
+            },
+            {
+              "title": "É Bom Mesmo ou Puro Marketing? Raio-X de Maquiagem",
+              "slug": "e-bom-mesmo-ou-puro-marketing-raio-x-de-maquiagem"
+            },
+            {
+              "title": "Mitos e Verdades Sobre Maquiagem que Você Precisa Saber",
+              "slug": "mitos-e-verdades-sobre-maquiagem-que-voce-precisa-saber"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
